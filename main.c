@@ -1,53 +1,7 @@
 #include <stdio.h>
 
-// void mashq1(void)
-// {
-//     for (int i = 1; i < 21; i++)
-//     {
-//         printf("%d\n", i);
-//     }
-// }
 
-
-// void mashq2(void)
-// {
-//     for (int i = 0; i < 51; i+=2)
-//     {
-//         printf("%d\n", i);
-//     }
-// }
-
-
-// void mashq3(void)
-// {
-//     int sum = 0;
-
-//     for (int i = 1; i < 101; i++)
-//     {
-//         sum +=i;
-
-        
-//     }
-//     printf("%d", sum);
-// }
-
-
-
-// void mashq4(void)
-// {
-//     int user;
-//     printf("\nSon kiriting: ");
-//     scanf("%d",&user);
-
-//     if(user % 2 == 0){
-//         printf("Juft");
-//     }else{
-//         printf("Toq");
-//     }
-// }
-
-
-void mashq5(void)
+void mashq1(void)
 {
     int user;
     printf("\nSon kiriting: ");
@@ -63,7 +17,7 @@ void mashq5(void)
 }
 
 
-void mashq6(void)
+void mashq2(void)
 {
     int user;
     printf("\nSon kiriting: ");
@@ -80,7 +34,7 @@ void mashq6(void)
 }
 
 
-void mashq7(void)
+void mashq3(void)
 {
     int user;
     printf("\nSon kiriting: ");
@@ -99,7 +53,7 @@ void mashq7(void)
 
 
 
-void mashq8(void)
+void mashq4(void)
 {
     int user;
     printf("\nSon kiriting: ");
@@ -120,12 +74,9 @@ void mashq8(void)
 
 int main(void)
 {
-    // mashq1();
-    // mashq2();
-    // mashq3();
-    // mashq4();
-    mashq5();
-    mashq6();
-    mashq7();
-    mashq8();
+   
+    mashq1();
+    mashq2();
+    mashq3();
+    mashq4();
 }
